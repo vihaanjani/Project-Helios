@@ -1,6 +1,6 @@
-Helios/vault/
-Helios/temp/
-Helios/models/
+Helios/vault/*
+Helios/temp/*
+Helios/models/*
 
 !Helios/vault/.gitkeep
 !Helios/temp/.gitkeep
