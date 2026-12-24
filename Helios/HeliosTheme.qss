@@ -1,0 +1,17 @@
+HeliosWindow {
+    background-color: #050304;
+}
+
+TitleBarButton {
+    qproperty-normalColor: #d7d9de;
+    qproperty-hoverColor: #ffffff;
+    qproperty-pressedColor: #d6a85f;
+
+    qproperty-normalBackgroundColor: transparent;
+    qproperty-hoverBackgroundColor: #24100d;
+    qproperty-pressedBackgroundColor: #3a1915;
+
+    margin: 0px;
+    padding: 0px;
+}
+
