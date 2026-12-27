@@ -12,7 +12,7 @@ class HeliosWindow(FramelessWindow):
         self.resize(1440, 900)
         self.setMinimumSize(1000, 600)
 
-        with open("Helios/HeliosTheme.qss", "r") as file:
+        with open("Helios/app/ui/HeliosTheme.qss", "r") as file:
             self.setStyleSheet(file.read())
 
 
