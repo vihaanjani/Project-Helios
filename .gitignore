@@ -1,7 +1,10 @@
 Helios/vault/*
 Helios/temp/*
 Helios/models/*
+Helios/weights/*
+Helios/app/models/*
 
 !Helios/vault/.gitkeep
 !Helios/temp/.gitkeep
 !Helios/models/.gitkeep
+!Helios/app/models/.gitkeep
