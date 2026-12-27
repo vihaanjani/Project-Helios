@@ -1,0 +1,17 @@
+{
+    "agents":{
+        "atlas":{
+            "model":"qwen3:8b",
+            "desc":"Just A Rather Very Intelligent System"
+        },
+        "orion":{
+            "model":"qwen3:8b",
+            "desc":"Just A Rather Very Intelligent System for Code Generation"
+        },
+        "forge":{
+            "model":"qwen3:8b",
+            "desc":"Just A Rather Very Intelligent System for CAD File Generation"
+        }
+
+    }
+}
