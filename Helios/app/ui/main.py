@@ -1,7 +1,10 @@
 import sys
+from pathlib import Path
 
 from PySide6.QtWidgets import QApplication
 from qframelesswindow import FramelessWindow
+
+from Helios.app.ui.core.functionality import FunctionalCore
 
 
 class HeliosWindow(FramelessWindow):
@@ -12,8 +15,25 @@ class HeliosWindow(FramelessWindow):
         self.resize(1440, 900)
         self.setMinimumSize(1000, 600)
 
-        with open("Helios/app/ui/HeliosTheme.qss", "r") as file:
+        self.core = FunctionalCore(
+            parent=self,
+            name="Helios",
+            outer_color="#ffae38",
+            inner_color="#ffe6a3",
+            accent_color="#ff601c",
+            x=self.width() // 2,
+            y=self.height() // 2,
+            radius=115,
+        )
+
+        theme_path = Path(__file__).with_name("HeliosTheme.qss")
+        with theme_path.open(encoding="utf-8") as file:
             self.setStyleSheet(file.read())
+
+    def resizeEvent(self, event):
+        super().resizeEvent(event)
+        if hasattr(self, "core"):
+            self.core.set_position(self.width() // 2, self.height() // 2)
 
 
 if __name__ == "__main__":
