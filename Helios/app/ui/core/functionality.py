@@ -4,6 +4,7 @@ from Helios.app.ui.core.core import Core
 from PySide6.QtCore import Qt
 
 
+
 class FunctionalCore(Core):
     def __init__(self, name, outer_color, inner_color, accent_color, x, y, radius, parent=None):
         super().__init__(
