@@ -8,3 +8,10 @@ Helios/app/models/*
 !Helios/temp/.gitkeep
 !Helios/models/.gitkeep
 !Helios/app/models/.gitkeep
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Local virtual environment
+.venv/

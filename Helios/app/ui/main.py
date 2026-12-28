@@ -18,10 +18,10 @@ class HeliosWindow(FramelessWindow):
 
         self.core = FunctionalCore(
             parent=self,
-            name="atlas",
-            outer_color="#78d98b",
-            inner_color="#d5ffd9",
-            accent_color="#1f9d55",
+            name="helios",
+            outer_color="#f2a23a",
+            inner_color="#ffd08a",
+            accent_color="#c85a18",
             x=self.width() // 2,
             y=self.height() // 2,
             radius=115,
