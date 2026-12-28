@@ -1,12 +1,18 @@
-#Functional Cores are Cores with Functionality Methods
 
 from Helios.app.ui.core.core import Core
-from PySide6.QtCore import Qt
-
-
 
 class FunctionalCore(Core):
-    def __init__(self, name, outer_color, inner_color, accent_color, x, y, radius, parent=None):
+    def __init__(
+        self,
+        name,
+        outer_color,
+        inner_color,
+        accent_color,
+        x,
+        y,
+        radius,
+        parent=None,
+    ):
         super().__init__(
             name=name,
             outer_color=outer_color,
@@ -26,4 +32,5 @@ class FunctionalCore(Core):
 
     def hide(self):
         super().hide()
+
 
