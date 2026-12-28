@@ -99,8 +99,9 @@ class Core(QWidget):
             self._draw_light(p)
             self._draw_rim(p, angle)
             self._draw_band(p, angle)
-            p.scale(self.label_scale, self.label_scale * .57)
-            p.fillPath(self.label, self.inner_color)
+            if getattr(self, "show_name", True):
+                p.scale(self.label_scale, self.label_scale * .57)
+                p.fillPath(self.label, self.inner_color)
 
     def _draw_light(self, p):
         glow = QRadialGradient(0, 0, self.HALO_RADIUS)

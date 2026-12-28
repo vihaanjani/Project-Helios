@@ -1,6 +1,7 @@
 #Functional Cores are Cores with Functionality Methods
 
 from Helios.app.ui.core.core import Core
+from PySide6.QtCore import Qt
 
 
 class FunctionalCore(Core):
@@ -15,3 +16,13 @@ class FunctionalCore(Core):
             radius=radius,
             parent=parent,
         )
+
+        self.show_name = True
+        self._normal_state = None
+
+    def show(self):
+        super().show()
+
+    def hide(self):
+        super().hide()
+

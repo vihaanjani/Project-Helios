@@ -1,6 +1,7 @@
 import sys
 from pathlib import Path
 
+from PySide6.QtCore import Qt
 from PySide6.QtWidgets import QApplication
 from qframelesswindow import FramelessWindow
 
@@ -34,7 +35,6 @@ class HeliosWindow(FramelessWindow):
         super().resizeEvent(event)
         if hasattr(self, "core"):
             self.core.set_position(self.width() // 2, self.height() // 2)
-
 
 if __name__ == "__main__":
     app = QApplication(sys.argv)
