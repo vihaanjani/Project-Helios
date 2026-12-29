@@ -7,6 +7,7 @@ from qframelesswindow import FramelessWindow
 
 from Helios.app.ui.core.functionality import FunctionalCore
 from Helios.app.ui.setup_terminal import PROFILE, SetupTerminal
+from Helios.app.agents.helios import HeliosTerminal
 
 
 class HeliosWindow(FramelessWindow):
@@ -71,8 +72,10 @@ class HeliosWindow(FramelessWindow):
             self.setStyleSheet(file.read())
 
         self.setup_terminal = SetupTerminal(self, profile_path)
+
         if not self.setup_terminal.setup_complete:
-            self.setup_terminal.completed.connect(self.setFocus)
+            self.helios_terminal.hide()
+            self.setup_terminal.completed.connect(self.show_helios_terminal)
             self.setup_terminal.start()
             self.titleBar.raise_()
 
@@ -98,6 +101,8 @@ class HeliosWindow(FramelessWindow):
             self.core.set_position(self.width() // 2, self.height() // 2)
         if hasattr(self, "setup_terminal"):
             self.setup_terminal.setGeometry(self.rect())
+        if hasattr(self, "helios_terminal") and self.helios_terminal.isVisible():
+            self.position_helios_terminal()
 
 
 if __name__ == "__main__":
