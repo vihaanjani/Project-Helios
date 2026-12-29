@@ -73,7 +73,6 @@ class HeliosWindow(FramelessWindow):
         self.setup_terminal = SetupTerminal(self, profile_path)
 
         if not self.setup_terminal.setup_complete:
-            self.setup_terminal.completed.connect(self.setup_terminal_completed)
             self.setup_terminal.start()
             self.titleBar.raise_()
 
