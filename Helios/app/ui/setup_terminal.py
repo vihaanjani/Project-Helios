@@ -302,6 +302,7 @@ class SetupTerminal(QFrame):
             self.matrix_columns.append((lane * width, speed, shift, tile, mark_info))
 
     def paintEvent(self, event):
+        del event
         seconds = self.clock.elapsed() / 1000
         with QPainter(self) as p:
             p.fillRect(self.rect(), Qt.black)

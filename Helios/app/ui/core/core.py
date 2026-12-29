@@ -90,6 +90,7 @@ class Core(QWidget):
         self.update()
 
     def paintEvent(self, event):
+        del event
         with QPainter(self) as p:
             p.setRenderHint(QPainter.Antialiasing)
             p.translate(self.width() / 2, self.height() / 2)
