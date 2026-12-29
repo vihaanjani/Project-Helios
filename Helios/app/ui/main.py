@@ -7,7 +7,6 @@ from qframelesswindow import FramelessWindow
 
 from Helios.app.ui.core.functionality import FunctionalCore
 from Helios.app.ui.setup_terminal import PROFILE, SetupTerminal
-from Helios.app.agents.helios import HeliosTerminal
 
 
 class HeliosWindow(FramelessWindow):
