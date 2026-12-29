@@ -99,8 +99,6 @@ class HeliosWindow(FramelessWindow):
             self.core.set_position(self.width() // 2, self.height() // 2)
         if hasattr(self, "setup_terminal"):
             self.setup_terminal.setGeometry(self.rect())
-        if hasattr(self, "helios_terminal") and self.helios_terminal.isVisible():
-            self.position_helios_terminal()
 
 
 if __name__ == "__main__":
